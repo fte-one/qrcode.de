@@ -152,5 +152,5 @@ style / frame / with logo, download PNG + SVG and feed them to `/qr-code-scanner
 
 ### Anbieter
 
-Impressum/Datenschutz laufen seit 2026-11-20 auf **FTE.ONE c/o OK Venture GmbH** (wie fte.one und vibecapture.app).
+Impressum/Datenschutz laufen seit 2026-11-20 auf **FTE.ONE C/O OK Venture GmbH** (wie fte.one und vibecapture.app).
 Alle Firmendaten stehen in `src/lib/company.ts` – dort ändern, nicht in den Seiten.
