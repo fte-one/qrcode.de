@@ -22,7 +22,7 @@ export default function DatenschutzPage() {
 
       <h2>2. Verantwortliche Stelle</h2>
       <address>
-        <p className="!mb-0 font-semibold !text-ink">{COMPANY.legalLine}</p>
+        <p className="!mb-0 font-semibold !text-ink">{COMPANY.legalName}</p>
         <p className="!mb-0">{COMPANY.street}</p>
         <p className="!mb-0">{COMPANY.city}</p>
         <p>{COMPANY.country}</p>

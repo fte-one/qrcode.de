@@ -6,7 +6,7 @@ import { LegalPage } from '@/components/site/LegalPage'
 export const metadata: Metadata = {
   title: 'Impressum',
   description:
-    'Impressum von qrcode.de: Anbieter ist FTE.ONE C/O OK Venture GmbH, Frankfurt am Main. Kontakt, Handelsregister und Verantwortliche des QR-Code-Generators.',
+    'Impressum von qrcode.de: Anbieter ist die OK Venture GmbH, Voelckerstr. 6, 60322 Frankfurt am Main. Kontakt, Handelsregister und Verantwortliche des QR-Code-Generators.',
   openGraph: { title: 'Impressum', url: '/impressum', images: [ogImage] },
   alternates: { canonical: '/impressum' },
 }
@@ -16,7 +16,7 @@ export default function ImpressumPage() {
     <LegalPage title="Impressum">
       <h2>Angaben gemäß § 5 DDG</h2>
       <address>
-        <p className="!mb-0 font-semibold !text-ink">{COMPANY.legalLine}</p>
+        <p className="!mb-0 font-semibold !text-ink">{COMPANY.legalName}</p>
         <p className="!mb-0">{COMPANY.street}</p>
         <p className="!mb-0">{COMPANY.city}</p>
         <p>{COMPANY.country}</p>
@@ -43,11 +43,11 @@ export default function ImpressumPage() {
       <p>{COMPANY.managingDirector} (Anschrift wie oben)</p>
 
       <p>
-        qrcode.de ist ein Projekt von{' '}
+        qrcode.de und{' '}
         <a href={COMPANY.url} target="_blank" rel="noopener">
           FTE.ONE
-        </a>
-        .
+        </a>{' '}
+        sind Angebote der {COMPANY.legalName}.
       </p>
 
       <h2>Haftung für Inhalte</h2>

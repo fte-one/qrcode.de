@@ -1,6 +1,8 @@
 // Anbieter von qrcode.de – dieselbe Gesellschaft wie bei fte.one und vibecapture.app.
 // Impressum, Datenschutz, Footer und strukturierte Daten lesen von hier.
 export const COMPANY = {
+  // Anbieter und Vertragspartner ist die OK Venture GmbH; FTE.ONE ist ihr Angebot.
+  legalName: 'OK Venture GmbH',
   legalLine: 'FTE.ONE C/O OK Venture GmbH',
   street: 'Voelckerstr. 6',
   city: '60322 Frankfurt am Main',
